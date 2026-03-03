@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  worldmonitor:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # API Keys (add your keys here or use .env file)
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - FINNHUB_API_KEY=${FINNHUB_API_KEY}
+      - FRED_API_KEY=${FRED_API_KEY}
+      - ACLED_ACCESS_TOKEN=${ACLED_ACCESS_TOKEN}
+      - ACLED_EMAIL=${ACLED_EMAIL}
+      - CLOUDFLARE_API_TOKEN=${CLOUDFLARE_API_TOKEN}
+      - NASA_FIRMS_API_KEY=${NASA_FIRMS_API_KEY}
+      - UPSTASH_REDIS_REST_URL=${UPSTASH_REDIS_REST_URL}
+      - UPSTASH_REDIS_REST_TOKEN=${UPSTASH_REDIS_REST_TOKEN}
+      - WS_RELAY_URL=${WS_RELAY_URL}
+      - RELAY_SHARED_SECRET=${RELAY_SHARED_SECRET}
+      - TARGET_SERVER_URL=${TARGET_SERVER_URL}
+      - TARGET_SERVER_API_KEY=${TARGET_SERVER_API_KEY}
+      # Application configuration
+      - NODE_ENV=production
+      - VITE_VARIANT=full
+    volumes:
+      # Mount local data directory for persistence
+      - ./data:/app/data
+      # Mount logs directory
+      - ./logs:/app/logs
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:3000/api/version"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+    networks:
+      - worldmonitor-network
+
+  # Redis cache service (optional - for rate limiting and caching)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+    networks:
+      - worldmonitor-network
+
+volumes:
+  redis-data:
+    driver: local
+
+networks:
+  worldmonitor-network:
+    driver: bridge

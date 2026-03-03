@@ -1,0 +1,27 @@
+{
+  "/api/version": {
+    "status": "invalid_json",
+    "response": "// Non-sebuf: returns XML/HTML, stays as standalone Vercel function\nexport const config = { runtime: 'edge' };\n\nconst RELEASES_URL = 'https://api.github.com/repos/koala73/worldmonitor/releases/latest'"
+  },
+  "/api/polymarket/v1/list-markets": {
+    "status": "success",
+    "data_type": "object",
+    "is_array": true,
+    "has_data": true,
+    "sample": "[{\"id\":\"1473735\",\"question\":\"Herbert vs. Bailly: Set 1 Games O/U 8.5\",\"conditionId\":\"0xf2c50295b175139466e0bb55ca136dd48743ae67ddac3d098831758f64155b43\",\"slug\":\"atp-herbert-bailly-2026-03-02-first-set..."
+  },
+  "/api/oref-alerts/v1/list-alerts": {
+    "status": "success",
+    "data_type": "object",
+    "is_array": false,
+    "has_data": true,
+    "sample": "{\"error\":\"Not found\"}..."
+  },
+  "/api/gpsjam/v1/list-jamming": {
+    "status": "success",
+    "data_type": "object",
+    "is_array": false,
+    "has_data": true,
+    "sample": "{\"error\":\"Not found\"}..."
+  }
+}

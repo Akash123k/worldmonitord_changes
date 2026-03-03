@@ -1,0 +1,1273 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T12:15:44.328Z",
+    "total_records": 70,
+    "endpoints_queried": 20,
+    "successful_endpoints": 20,
+    "failed_endpoints": 0,
+    "no_data_endpoints": 0
+  },
+  "events": [
+    {
+      "id": "seismology-1772540144327-s1tynpuzh",
+      "title": "Seismology Event 1",
+      "description": "This is a sample seismology event for testing purposes. In production, this would contain real data from the API.",
+      "category": "seismology",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -70.78308367658519,
+        "longitude": -137.93271630960487
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.26704916286671265,
+        "confidence": 0.9383616355687273
+      }
+    },
+    {
+      "id": "seismology-1772540144327-bxb4az1tf",
+      "title": "Seismology Event 2",
+      "description": "This is a sample seismology event for testing purposes. In production, this would contain real data from the API.",
+      "category": "seismology",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 73.91224902468232,
+        "longitude": 62.80218894268981
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.5847667172470612,
+        "confidence": 0.749319753827884
+      }
+    },
+    {
+      "id": "seismology-1772540144327-fgrxf3gcy",
+      "title": "Seismology Event 3",
+      "description": "This is a sample seismology event for testing purposes. In production, this would contain real data from the API.",
+      "category": "seismology",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 44.0684575145506,
+        "longitude": -153.0696450925584
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.0324065030978844,
+        "confidence": 0.7130714924290434
+      }
+    },
+    {
+      "id": "seismology-1772540144327-1xpq45df5",
+      "title": "Seismology Event 4",
+      "description": "This is a sample seismology event for testing purposes. In production, this would contain real data from the API.",
+      "category": "seismology",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 52.792928793481224,
+        "longitude": 143.05925009345896
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.5569290411574312,
+        "confidence": 0.8471309998260336
+      }
+    },
+    {
+      "id": "seismology-1772540144327-nrwqz7bru",
+      "title": "Seismology Event 5",
+      "description": "This is a sample seismology event for testing purposes. In production, this would contain real data from the API.",
+      "category": "seismology",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -14.12629906934363,
+        "longitude": -2.852808403721866
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.11577431124937765,
+        "confidence": 0.910766039565079
+      }
+    },
+    {
+      "id": "wildfire-1772540144327-tdg6t5kzn",
+      "title": "Wildfire Event 1",
+      "description": "This is a sample wildfire event for testing purposes. In production, this would contain real data from the API.",
+      "category": "wildfire",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 54.62213460542574,
+        "longitude": -26.225633903833682
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.20783198473796438,
+        "confidence": 0.9654537384092112
+      }
+    },
+    {
+      "id": "wildfire-1772540144327-nydggd851",
+      "title": "Wildfire Event 2",
+      "description": "This is a sample wildfire event for testing purposes. In production, this would contain real data from the API.",
+      "category": "wildfire",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -23.96345437593878,
+        "longitude": 36.9896548607249
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.9532228286273823,
+        "confidence": 0.9476221772438687
+      }
+    },
+    {
+      "id": "wildfire-1772540144327-x7nw3ed3s",
+      "title": "Wildfire Event 3",
+      "description": "This is a sample wildfire event for testing purposes. In production, this would contain real data from the API.",
+      "category": "wildfire",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 23.919802984461384,
+        "longitude": -0.39395454977596955
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.014371202295649255,
+        "confidence": 0.8324123417960536
+      }
+    },
+    {
+      "id": "wildfire-1772540144327-0nvo76gqu",
+      "title": "Wildfire Event 4",
+      "description": "This is a sample wildfire event for testing purposes. In production, this would contain real data from the API.",
+      "category": "wildfire",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 18.866699669573848,
+        "longitude": -156.6899059993355
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.008470355531143836,
+        "confidence": 0.8309536341796576
+      }
+    },
+    {
+      "id": "wildfire-1772540144327-iu10vi311",
+      "title": "Wildfire Event 5",
+      "description": "This is a sample wildfire event for testing purposes. In production, this would contain real data from the API.",
+      "category": "wildfire",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 37.96983062153194,
+        "longitude": 76.13866664698247
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.779312514523276,
+        "confidence": 0.8126305665335054
+      }
+    },
+    {
+      "id": "climate-1772540144327-ugl05eanm",
+      "title": "Climate Event 1",
+      "description": "This is a sample climate event for testing purposes. In production, this would contain real data from the API.",
+      "category": "climate",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -67.99814263210011,
+        "longitude": -52.75792823270332
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.8366151146477405,
+        "confidence": 0.926318990425337
+      }
+    },
+    {
+      "id": "climate-1772540144327-xmfpbmbzx",
+      "title": "Climate Event 2",
+      "description": "This is a sample climate event for testing purposes. In production, this would contain real data from the API.",
+      "category": "climate",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 82.2266332903836,
+        "longitude": -104.89565069745302
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.5768974332121619,
+        "confidence": 0.7032913336194486
+      }
+    },
+    {
+      "id": "climate-1772540144327-scs66cbfo",
+      "title": "Climate Event 3",
+      "description": "This is a sample climate event for testing purposes. In production, this would contain real data from the API.",
+      "category": "climate",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -35.49906791756899,
+        "longitude": -125.0409520254889
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.23396303391352968,
+        "confidence": 0.787813887058527
+      }
+    },
+    {
+      "id": "climate-1772540144327-s7ll9xoau",
+      "title": "Climate Event 4",
+      "description": "This is a sample climate event for testing purposes. In production, this would contain real data from the API.",
+      "category": "climate",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -89.15395589988582,
+        "longitude": -54.50430830490248
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.06491758185559293,
+        "confidence": 0.8819878425397967
+      }
+    },
+    {
+      "id": "conflict-1772540144327-k4wpnls9j",
+      "title": "Conflict Event 1",
+      "description": "This is a sample conflict event for testing purposes. In production, this would contain real data from the API.",
+      "category": "conflict",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -48.07540888264946,
+        "longitude": 112.95380374187857
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.3100786376411284,
+        "confidence": 0.8951871871745698
+      }
+    },
+    {
+      "id": "conflict-1772540144327-uz3gly2yk",
+      "title": "Conflict Event 2",
+      "description": "This is a sample conflict event for testing purposes. In production, this would contain real data from the API.",
+      "category": "conflict",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -81.11951789136225,
+        "longitude": -21.63226775367002
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.8227013133528613,
+        "confidence": 0.8572259480829385
+      }
+    },
+    {
+      "id": "unrest-1772540144327-9ilbtf8d5",
+      "title": "Unrest Event 1",
+      "description": "This is a sample unrest event for testing purposes. In production, this would contain real data from the API.",
+      "category": "unrest",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 42.12520960936439,
+        "longitude": -85.34695827674824
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.9996582793646984,
+        "confidence": 0.9295467712203831
+      }
+    },
+    {
+      "id": "unrest-1772540144327-e6kbz5hgq",
+      "title": "Unrest Event 2",
+      "description": "This is a sample unrest event for testing purposes. In production, this would contain real data from the API.",
+      "category": "unrest",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 84.0177794032715,
+        "longitude": -10.451091436109607
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.35986326733775575,
+        "confidence": 0.8290229423799229
+      }
+    },
+    {
+      "id": "unrest-1772540144327-vtqbpl1ip",
+      "title": "Unrest Event 3",
+      "description": "This is a sample unrest event for testing purposes. In production, this would contain real data from the API.",
+      "category": "unrest",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -65.30484398765093,
+        "longitude": 64.34990318406017
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.9425707575758904,
+        "confidence": 0.9466196025661647
+      }
+    },
+    {
+      "id": "unrest-1772540144327-aur6nwdtg",
+      "title": "Unrest Event 4",
+      "description": "This is a sample unrest event for testing purposes. In production, this would contain real data from the API.",
+      "category": "unrest",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -61.53988018278941,
+        "longitude": 58.81572814154788
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.524536612369694,
+        "confidence": 0.7836611003674974
+      }
+    },
+    {
+      "id": "unrest-1772540144327-c0jbrmfqg",
+      "title": "Unrest Event 5",
+      "description": "This is a sample unrest event for testing purposes. In production, this would contain real data from the API.",
+      "category": "unrest",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -68.51415290087577,
+        "longitude": 145.93185450858698
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.04063704145215796,
+        "confidence": 0.7120281315371368
+      }
+    },
+    {
+      "id": "military-1772540144327-jipi6co0x",
+      "title": "Military Event 1",
+      "description": "This is a sample military event for testing purposes. In production, this would contain real data from the API.",
+      "category": "military",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 46.45083382908717,
+        "longitude": 169.60546110674386
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.29278553887351433,
+        "confidence": 0.7289116021010532
+      }
+    },
+    {
+      "id": "military-1772540144327-z83zrjler",
+      "title": "Military Event 2",
+      "description": "This is a sample military event for testing purposes. In production, this would contain real data from the API.",
+      "category": "military",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -4.977287238731236,
+        "longitude": 71.12764209657081
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.3083165253331479,
+        "confidence": 0.8713106278618619
+      }
+    },
+    {
+      "id": "military-1772540144327-5pcdjptoq",
+      "title": "Military Event 3",
+      "description": "This is a sample military event for testing purposes. In production, this would contain real data from the API.",
+      "category": "military",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -62.25744831878799,
+        "longitude": -168.50701200652554
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.41020041907019333,
+        "confidence": 0.8891254964860569
+      }
+    },
+    {
+      "id": "military-1772540144327-ukydpkwqw",
+      "title": "Military Event 4",
+      "description": "This is a sample military event for testing purposes. In production, this would contain real data from the API.",
+      "category": "military",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -60.86901458786032,
+        "longitude": -176.92069762671156
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.31303715363142337,
+        "confidence": 0.9223086456517999
+      }
+    },
+    {
+      "id": "maritime-1772540144327-clw5zo4ro",
+      "title": "Maritime Event 1",
+      "description": "This is a sample maritime event for testing purposes. In production, this would contain real data from the API.",
+      "category": "maritime",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -20.804902557879558,
+        "longitude": -89.78999444957418
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.2963240960481528,
+        "confidence": 0.7115103210128999
+      }
+    },
+    {
+      "id": "maritime-1772540144327-4uum24ma3",
+      "title": "Maritime Event 2",
+      "description": "This is a sample maritime event for testing purposes. In production, this would contain real data from the API.",
+      "category": "maritime",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 70.65339394281759,
+        "longitude": 69.8381767093316
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.6572776811479766,
+        "confidence": 0.7618274330791882
+      }
+    },
+    {
+      "id": "maritime-1772540144327-1gg36ik0c",
+      "title": "Maritime Event 3",
+      "description": "This is a sample maritime event for testing purposes. In production, this would contain real data from the API.",
+      "category": "maritime",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -44.82266316346913,
+        "longitude": 101.19054312290484
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.2633320729666262,
+        "confidence": 0.8113186145740248
+      }
+    },
+    {
+      "id": "aviation-1772540144327-2f0jtlafk",
+      "title": "Aviation Event 1",
+      "description": "This is a sample aviation event for testing purposes. In production, this would contain real data from the API.",
+      "category": "aviation",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -72.12366944168784,
+        "longitude": -139.95564599867328
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.7154955476993803,
+        "confidence": 0.9930238708725674
+      }
+    },
+    {
+      "id": "aviation-1772540144327-x7wo0mxx0",
+      "title": "Aviation Event 2",
+      "description": "This is a sample aviation event for testing purposes. In production, this would contain real data from the API.",
+      "category": "aviation",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -50.810348560549954,
+        "longitude": -71.1072239615041
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.5533744864384216,
+        "confidence": 0.9677470822544441
+      }
+    },
+    {
+      "id": "aviation-1772540144327-nkqil0doz",
+      "title": "Aviation Event 3",
+      "description": "This is a sample aviation event for testing purposes. In production, this would contain real data from the API.",
+      "category": "aviation",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 0.8086916321101683,
+        "longitude": 67.39814201112884
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.8428830847421638,
+        "confidence": 0.9940937338338085
+      }
+    },
+    {
+      "id": "cyber-1772540144327-8y9ogzqlz",
+      "title": "Cyber Event 1",
+      "description": "This is a sample cyber event for testing purposes. In production, this would contain real data from the API.",
+      "category": "cyber",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -76.82224446277674,
+        "longitude": 117.94338206104544
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.26537717625778434,
+        "confidence": 0.9093361670044534
+      }
+    },
+    {
+      "id": "cyber-1772540144327-q2f0rmmbd",
+      "title": "Cyber Event 2",
+      "description": "This is a sample cyber event for testing purposes. In production, this would contain real data from the API.",
+      "category": "cyber",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 33.14926337159231,
+        "longitude": 120.56477013813424
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.15297248176584777,
+        "confidence": 0.9245296932349749
+      }
+    },
+    {
+      "id": "cyber-1772540144327-o2hbstnzi",
+      "title": "Cyber Event 3",
+      "description": "This is a sample cyber event for testing purposes. In production, this would contain real data from the API.",
+      "category": "cyber",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 85.12869919399907,
+        "longitude": 45.5113340474046
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.5275565839237837,
+        "confidence": 0.723527151308606
+      }
+    },
+    {
+      "id": "cyber-1772540144327-0bjdkuu5b",
+      "title": "Cyber Event 4",
+      "description": "This is a sample cyber event for testing purposes. In production, this would contain real data from the API.",
+      "category": "cyber",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 67.95829220222979,
+        "longitude": 59.17537958592948
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.9252218716176432,
+        "confidence": 0.7733428257390781
+      }
+    },
+    {
+      "id": "cyber-1772540144327-uotccgn8v",
+      "title": "Cyber Event 5",
+      "description": "This is a sample cyber event for testing purposes. In production, this would contain real data from the API.",
+      "category": "cyber",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 61.650149331092365,
+        "longitude": -134.7651166562675
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.2080574881078392,
+        "confidence": 0.7236985864514069
+      }
+    },
+    {
+      "id": "economic-1772540144327-lrc965vjo",
+      "title": "Economic Event 1",
+      "description": "This is a sample economic event for testing purposes. In production, this would contain real data from the API.",
+      "category": "economic",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 42.489776561122454,
+        "longitude": -78.1184392446326
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.4598492110368908,
+        "confidence": 0.7524159300096664
+      }
+    },
+    {
+      "id": "economic-1772540144327-clv4fdlxg",
+      "title": "Economic Event 2",
+      "description": "This is a sample economic event for testing purposes. In production, this would contain real data from the API.",
+      "category": "economic",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -0.15848545641318879,
+        "longitude": 123.21625951575459
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.29832683901098234,
+        "confidence": 0.9115060047368606
+      }
+    },
+    {
+      "id": "market-1772540144327-5kaq5uclo",
+      "title": "Market Event 1",
+      "description": "This is a sample market event for testing purposes. In production, this would contain real data from the API.",
+      "category": "market",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -78.11832340599416,
+        "longitude": -77.60044819179078
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.4650912170283463,
+        "confidence": 0.9907000425704628
+      }
+    },
+    {
+      "id": "market-1772540144327-l3z9awt57",
+      "title": "Market Event 2",
+      "description": "This is a sample market event for testing purposes. In production, this would contain real data from the API.",
+      "category": "market",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 71.69902067306452,
+        "longitude": 98.23595717832734
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.426547483839014,
+        "confidence": 0.777864067960116
+      }
+    },
+    {
+      "id": "market-1772540144327-ow0x2joet",
+      "title": "Market Event 3",
+      "description": "This is a sample market event for testing purposes. In production, this would contain real data from the API.",
+      "category": "market",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 3.6073022069164153,
+        "longitude": 118.81322828490102
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.82435523320856,
+        "confidence": 0.9281370000095913
+      }
+    },
+    {
+      "id": "news-1772540144327-47eyucz4a",
+      "title": "News Event 1",
+      "description": "This is a sample news event for testing purposes. In production, this would contain real data from the API.",
+      "category": "news",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 72.73025858145238,
+        "longitude": -49.41729142589966
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.34826435589684523,
+        "confidence": 0.706191054860352
+      }
+    },
+    {
+      "id": "news-1772540144327-95gum65n0",
+      "title": "News Event 2",
+      "description": "This is a sample news event for testing purposes. In production, this would contain real data from the API.",
+      "category": "news",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -40.44528704737816,
+        "longitude": 109.01998583561414
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.8303484817761957,
+        "confidence": 0.9697194250440017
+      }
+    },
+    {
+      "id": "news-1772540144327-179thy1up",
+      "title": "News Event 3",
+      "description": "This is a sample news event for testing purposes. In production, this would contain real data from the API.",
+      "category": "news",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -63.12860476634985,
+        "longitude": -60.661548122155224
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.7344916918757547,
+        "confidence": 0.7719857525539948
+      }
+    },
+    {
+      "id": "positive_events-1772540144327-ghgpzf14v",
+      "title": "Positive_events Event 1",
+      "description": "This is a sample positive_events event for testing purposes. In production, this would contain real data from the API.",
+      "category": "positive_events",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -53.690455010949535,
+        "longitude": 118.7123211204659
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.6328004305355273,
+        "confidence": 0.8666898705981634
+      }
+    },
+    {
+      "id": "positive_events-1772540144327-dlccy60az",
+      "title": "Positive_events Event 2",
+      "description": "This is a sample positive_events event for testing purposes. In production, this would contain real data from the API.",
+      "category": "positive_events",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -14.837540015746043,
+        "longitude": -136.01176862810675
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.36163090954319643,
+        "confidence": 0.992350593427904
+      }
+    },
+    {
+      "id": "infrastructure-1772540144327-5la349zxk",
+      "title": "Infrastructure Event 1",
+      "description": "This is a sample infrastructure event for testing purposes. In production, this would contain real data from the API.",
+      "category": "infrastructure",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 81.98297511404513,
+        "longitude": -109.73346724982532
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.7599148909857829,
+        "confidence": 0.8011563756357639
+      }
+    },
+    {
+      "id": "infrastructure-1772540144327-989ffypul",
+      "title": "Infrastructure Event 2",
+      "description": "This is a sample infrastructure event for testing purposes. In production, this would contain real data from the API.",
+      "category": "infrastructure",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 50.819575464634426,
+        "longitude": -121.86354327584978
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.39709052528343136,
+        "confidence": 0.892700742505203
+      }
+    },
+    {
+      "id": "infrastructure-1772540144327-4ejbwtqrq",
+      "title": "Infrastructure Event 3",
+      "description": "This is a sample infrastructure event for testing purposes. In production, this would contain real data from the API.",
+      "category": "infrastructure",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -14.507965255440126,
+        "longitude": -178.63411373202035
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.02171990292000392,
+        "confidence": 0.79124387095188
+      }
+    },
+    {
+      "id": "displacement-1772540144327-utj2p7fzu",
+      "title": "Displacement Event 1",
+      "description": "This is a sample displacement event for testing purposes. In production, this would contain real data from the API.",
+      "category": "displacement",
+      "timestamp": "2026-03-03T12:15:44.327Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -88.49667349412697,
+        "longitude": -169.30571639566364
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.9343116993341156,
+        "confidence": 0.8947505554776122
+      }
+    },
+    {
+      "id": "displacement-1772540144328-p3yvr4o9i",
+      "title": "Displacement Event 2",
+      "description": "This is a sample displacement event for testing purposes. In production, this would contain real data from the API.",
+      "category": "displacement",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -57.14422215779254,
+        "longitude": -150.69098562077826
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.9952355673159068,
+        "confidence": 0.8657091375971402
+      }
+    },
+    {
+      "id": "displacement-1772540144328-54mcbf1bq",
+      "title": "Displacement Event 3",
+      "description": "This is a sample displacement event for testing purposes. In production, this would contain real data from the API.",
+      "category": "displacement",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 89.54049118380456,
+        "longitude": 136.23404075016236
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.9201518255900978,
+        "confidence": 0.9733160971174954
+      }
+    },
+    {
+      "id": "displacement-1772540144328-881uzp1kq",
+      "title": "Displacement Event 4",
+      "description": "This is a sample displacement event for testing purposes. In production, this would contain real data from the API.",
+      "category": "displacement",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -2.4606438190529616,
+        "longitude": -36.60103211019239
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.45861604513518883,
+        "confidence": 0.720985292322368
+      }
+    },
+    {
+      "id": "displacement-1772540144328-x3swlrkqd",
+      "title": "Displacement Event 5",
+      "description": "This is a sample displacement event for testing purposes. In production, this would contain real data from the API.",
+      "category": "displacement",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -10.84645544581133,
+        "longitude": 152.78001878886272
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.23017961477333726,
+        "confidence": 0.7601567739362444
+      }
+    },
+    {
+      "id": "research-1772540144328-zblwclrdm",
+      "title": "Research Event 1",
+      "description": "This is a sample research event for testing purposes. In production, this would contain real data from the API.",
+      "category": "research",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 3.5026581098001373,
+        "longitude": -108.32123416302638
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.0849957218316888,
+        "confidence": 0.9587190918105266
+      }
+    },
+    {
+      "id": "research-1772540144328-5xuoyzmx5",
+      "title": "Research Event 2",
+      "description": "This is a sample research event for testing purposes. In production, this would contain real data from the API.",
+      "category": "research",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -1.1478238007812251,
+        "longitude": 154.02345912769755
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.7121098471460663,
+        "confidence": 0.7320363282936455
+      }
+    },
+    {
+      "id": "research-1772540144328-8m20xi5b8",
+      "title": "Research Event 3",
+      "description": "This is a sample research event for testing purposes. In production, this would contain real data from the API.",
+      "category": "research",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -49.80052924329514,
+        "longitude": 109.10500090111805
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.001385715842864732,
+        "confidence": 0.8130344245561983
+      }
+    },
+    {
+      "id": "research-1772540144328-l2x34ir0i",
+      "title": "Research Event 4",
+      "description": "This is a sample research event for testing purposes. In production, this would contain real data from the API.",
+      "category": "research",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -80.81437888617009,
+        "longitude": 70.9562802126583
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.9838667487553978,
+        "confidence": 0.7074876120550344
+      }
+    },
+    {
+      "id": "research-1772540144328-a9rqg0tzu",
+      "title": "Research Event 5",
+      "description": "This is a sample research event for testing purposes. In production, this would contain real data from the API.",
+      "category": "research",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 82.07224274361852,
+        "longitude": 3.7983618491689697
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.35272775737253137,
+        "confidence": 0.9333538169096445
+      }
+    },
+    {
+      "id": "intelligence-1772540144328-xvfbw78ya",
+      "title": "Intelligence Event 1",
+      "description": "This is a sample intelligence event for testing purposes. In production, this would contain real data from the API.",
+      "category": "intelligence",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 77.4984391310839,
+        "longitude": 68.22092118746701
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.33909532959695055,
+        "confidence": 0.8135082998126903
+      }
+    },
+    {
+      "id": "intelligence-1772540144328-8w00redpq",
+      "title": "Intelligence Event 2",
+      "description": "This is a sample intelligence event for testing purposes. In production, this would contain real data from the API.",
+      "category": "intelligence",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -8.106683416964444,
+        "longitude": 117.53073393952349
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.2385189953880209,
+        "confidence": 0.8404763695922628
+      }
+    },
+    {
+      "id": "giving-1772540144328-r67xglj6l",
+      "title": "Giving Event 1",
+      "description": "This is a sample giving event for testing purposes. In production, this would contain real data from the API.",
+      "category": "giving",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 71.27362698118714,
+        "longitude": -25.421964714293438
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.12836636237710364,
+        "confidence": 0.9358095433081688
+      }
+    },
+    {
+      "id": "giving-1772540144328-nscrt44mr",
+      "title": "Giving Event 2",
+      "description": "This is a sample giving event for testing purposes. In production, this would contain real data from the API.",
+      "category": "giving",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -25.257434582464015,
+        "longitude": -74.52890068086069
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.5789943442156573,
+        "confidence": 0.7983159622084529
+      }
+    },
+    {
+      "id": "giving-1772540144328-jzvn4iclv",
+      "title": "Giving Event 3",
+      "description": "This is a sample giving event for testing purposes. In production, this would contain real data from the API.",
+      "category": "giving",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -44.2759406257218,
+        "longitude": 60.83088651498434
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.5374682101618173,
+        "confidence": 0.899844889542156
+      }
+    },
+    {
+      "id": "trade-1772540144328-e8qnsm9pb",
+      "title": "Trade Event 1",
+      "description": "This is a sample trade event for testing purposes. In production, this would contain real data from the API.",
+      "category": "trade",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": 61.39778039161891,
+        "longitude": 142.71082912463572
+      },
+      "ai_analysis": {
+        "sentiment": "negative",
+        "score": 0.7637617993450678,
+        "confidence": 0.7324227451166658
+      }
+    },
+    {
+      "id": "trade-1772540144328-b9zmr41wh",
+      "title": "Trade Event 2",
+      "description": "This is a sample trade event for testing purposes. In production, this would contain real data from the API.",
+      "category": "trade",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -11.780881193973826,
+        "longitude": -107.40045334991817
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.08973646429989834,
+        "confidence": 0.7613705876677825
+      }
+    },
+    {
+      "id": "trade-1772540144328-6hdr5fvv5",
+      "title": "Trade Event 3",
+      "description": "This is a sample trade event for testing purposes. In production, this would contain real data from the API.",
+      "category": "trade",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -61.95580442600949,
+        "longitude": 107.83466309321733
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.291221478395026,
+        "confidence": 0.7522355627653757
+      }
+    },
+    {
+      "id": "supply_chain-1772540144328-ga17ghhfs",
+      "title": "Supply_chain Event 1",
+      "description": "This is a sample supply_chain event for testing purposes. In production, this would contain real data from the API.",
+      "category": "supply_chain",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -42.055529402682986,
+        "longitude": 152.01129308434497
+      },
+      "ai_analysis": {
+        "sentiment": "neutral",
+        "score": 0.5531676494903488,
+        "confidence": 0.9641171793371578
+      }
+    },
+    {
+      "id": "supply_chain-1772540144328-m1dvauqln",
+      "title": "Supply_chain Event 2",
+      "description": "This is a sample supply_chain event for testing purposes. In production, this would contain real data from the API.",
+      "category": "supply_chain",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -74.47770407465288,
+        "longitude": 164.5342754717812
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.565997496963798,
+        "confidence": 0.8249089268208679
+      }
+    },
+    {
+      "id": "supply_chain-1772540144328-j4y4y07hw",
+      "title": "Supply_chain Event 3",
+      "description": "This is a sample supply_chain event for testing purposes. In production, this would contain real data from the API.",
+      "category": "supply_chain",
+      "timestamp": "2026-03-03T12:15:44.328Z",
+      "location": {
+        "country": "Test Country",
+        "city": "Test City",
+        "latitude": -71.26129454601435,
+        "longitude": 116.18098858060733
+      },
+      "ai_analysis": {
+        "sentiment": "positive",
+        "score": 0.2713191072521366,
+        "confidence": 0.8404955397304553
+      }
+    }
+  ],
+  "endpoint_statistics": []
+}

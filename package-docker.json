@@ -1,0 +1,14 @@
+{
+  "name": "world-monitor-docker",
+  "private": true,
+  "version": "2.5.23",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
